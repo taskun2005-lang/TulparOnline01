@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TULPAR ONLINE | Official</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#080d09;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ position:sticky;top:0;z-index:100;
+ background:#080d09f5;
+ border-bottom:1px solid #24472c;
+ padding:17px 5%;
+ display:flex;justify-content:space-between;
+ align-items:center;flex-wrap:wrap;gap:12px;
+}
+.logo{
+ color:#49f477;font-size:22px;
+ font-weight:900;letter-spacing:2px;
+}
+nav{display:flex;gap:17px;flex-wrap:wrap}
+nav a{
+ color:#ddd;text-decoration:none;font-size:13px;
+}
+nav a:hover{color:#4bfa77}
+.hero{
+ min-height:580px;padding:100px 20px;
+ display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ text-align:center;
+ background:
+ radial-gradient(ellipse at center,#1d6030,#0a170d 65%,#050806);
+}
+.hero small{color:#62ff87;letter-spacing:5px}
+.hero h1{
+ font-size:clamp(35px,8vw,68px);
+ color:#4afa79;margin:25px 0;
+ text-shadow:0 0 30px #20d94c;
+}
+.hero p{
+ color:#c1d0c4;max-width:550px;
+ line-height:1.8;
+}
+.btn{
+ display:inline-block;padding:15px 27px;
+ margin:12px 5px;border-radius:8px;
+ background:#42ed69;color:#061009;
+ border:0;text-decoration:none;
+ font-weight:bold;cursor:pointer;
+ transition:.2s;
+}
+.btn:hover{transform:translateY(-3px)}
+.btn2{
+ background:transparent;color:#52f47a;
+ border:1px solid #52f47a;
+}
+section{
+ padding:75px 6%;text-align:center;
+}
+.title{
+ font-size:30px;color:#50ef72;
+ margin-bottom:15px;
+}
+.subtitle{
+ color:#9ca99f;margin-bottom:35px;
+ line-height:1.7;
+}
+.dark{background:#0d160f}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;max-width:1100px;margin:auto;
+}
+.card{
+ background:linear-gradient(145deg,#14251a,#0c130e);
+ border:1px solid #294b31;
+ border-radius:13px;padding:27px 18px;
+ transition:.25s;
+}
+.card:hover{
+ transform:translateY(-5px);
+ border-color:#4aef70;
+}
+.card h3{color:#5af47b;margin-bottom:13px}
+.card p{
+ color:#aab8ad;line-height:1.7;font-size:14px;
+}
+.number{
+ color:#5afa7c;font-size:27px;
+ font-weight:900;margin:15px 0;
+}
+.promo-code{
+ font-size:26px;letter-spacing:2px;
+ color:#62ff86;font-weight:900;
+ margin:17px 0;
+}
+.promo-card .btn{width:100%;margin:8px 0 0}
+.badge{
+ display:inline-block;
+ background:#193c23;color:#62ff83;
+ border-radius:20px;padding:6px 13px;
+ font-size:11px;margin-bottom:10px;
+}
+.news{
+ max-width:800px;margin:auto;text-align:left;
+}
+.news .card{margin-bottom:15px}
+.news small{color:#56ee7b}
+.download{
+ background:linear-gradient(145deg,#12341d,#08100a);
+ border:1px solid #3de568;
+ border-radius:18px;padding:40px 20px;
+ max-width:700px;margin:auto;
+}
+footer{
+ padding:40px 15px;text-align:center;
+ background:#050805;color:#819086;
+ border-top:1px solid #203a26;
+ line-height:2;
+}
+footer a{color:#50ef72;text-decoration:none}
+@media(max-width:600px){
+ header{justify-content:center}
+ nav{justify-content:center;gap:13px}
+ nav a{font-size:12px}
+ section{padding:55px 17px}
+ .hero{min-height:520px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">TULPAR ONLINE</div>
+ <nav>
+  <a href="#home">Басты бет</a>
+  <a href="#about">Ойын</a>
+  <a href="#bonus">Бонус</a>
+  <a href="#promo">Промокод</a>
+  <a href="#features">Мүмкіндіктер</a>
+  <a href="#news">Жаңалықтар</a>
+ </nav>
+</header>
+
+<!-- БАСТЫ БЕТ -->
+<div class="hero" id="home">
+ <small>WELCOME TO THE NEW WORLD</small>
+ <h1>TULPAR ONLINE</h1>
+ <p>
+  Жаңа әлем. Жаңа өмір. Жаңа мүмкіндіктер!
+  Өз тарихыңды баста және өз жолыңды таңда!
+ </p>
+ <div>
+  <a class="btn" href="#download">ОЙЫНДЫ БАСТАУ</a>
+  <a class="btn btn2" href="#about">ТОЛЫҒЫРАҚ</a>
+ </div>
+</div>
+
+<!-- ОЙЫН -->
+<section id="about">
+ <h2 class="title">ОЙЫН ТУРАЛЫ</h2>
+ <p class="subtitle">
+  TULPAR ONLINE әлеміне қош келдің!
+ </p>
+ <div class="cards">
+  <div class="card">
+   <h3>🌆 Ашық әлем</h3>
+   <p>Қала ішінде еркін жүріп, өз тарихыңды құр.</p>
+  </div>
+  <div class="card">
+   <h3>🚘 Көліктер</h3>
+   <p>Әртүрлі көліктерді сатып ал және жүргіз.</p>
+  </div>
+  <div class="card">
+   <h3>🏠 Жылжымайтын мүлік</h3>
+   <p>Өзіңе үй, пәтер және бизнес сатып ал.</p>
+  </div>
+  <div class="card">
+   <h3>👥 RolePlay</h3>
+   <p>Басқа ойыншылармен бірге ойын әлемінде өмір сүр.</p>
+  </div>
+ </div>
+</section>
+
+<!-- БОНУС -->
+<section class="dark" id="bonus">
+ <h2 class="title">🎁 БАСТАПҚЫ БОНУСТАР</h2>
+ <p class="subtitle">Жаңа ойыншыларға арналған сыйлықтар</p>
+ <div class="cards">
+  <div class="card">
+   <h3>💰 Ойын ақшасы</h3>
+   <div class="number">50 000 000 ₸</div>
+   <p>Бастапқы бонус</p>
+  </div>
+  <div class="card">
+   <h3>💎 BC</h3>
+   <div class="number">5 000 BC</div>
+   <p>Бастапқы валюта</p>
+  </div>
+  <div class="card">
+   <h3>🎁 Арнайы сыйлықтар</h3>
+   <div class="number">VIP</div>
+   <p>Қосымша сыйлықтар мен акциялар</p>
+  </div>
+ </div>
+</section>
+
+<!-- ПРОМОКОДТАР -->
+<section id="promo">
+ <h2 class="title">🎟 ПРОМОКОДТАР</h2>
+ <p class="subtitle">
+  TULPAR ONLINE промокодтарын көшір!
+ </p>
+
+ <div class="cards">
+  <div class="card promo-card">
+   <span class="badge">SPECIAL PROMO</span>
+   <h3>🔥 TULPAR</h3>
+   <div class="promo-code">Tulpar</div>
+   <button class="btn" onclick="copyPromo('Tulpar',this)">
+    КӨШІРУ
+   </button>
+  </div>
+
+  <div class="card promo-card">
+   <span class="badge">NEW YEAR</span>
+   <h3>🎄 ЖАҢА ЖЫЛ</h3>
+   <div class="promo-code">New year</div>
+   <button class="btn" onclick="copyPromo('New year',this)">
+    КӨШІРУ
+   </button>
+  </div>
+ </div>
+ <p id="copyStatus" style="color:#50ef72;margin-top:20px"></p>
+</section>
+
+<!-- МҮМКІНДІКТЕР -->
+<section class="dark" id="features">
+ <h2 class="title">ОЙЫН МҮМКІНДІКТЕРІ</h2>
+ <p class="subtitle">Өз өміріңді өзің құр!</p>
+
+ <div class="cards">
+  <div class="card">
+   <h3>🚗 Автосалон</h3>
+   <p>Әртүрлі көліктер мен автокөлік әлемі.</p>
+  </div>
+  <div class="card">
+   <h3>🏡 Үйлер</h3>
+   <p>Өзіңе жеке үй сатып ал.</p>
+  </div>
+  <div class="card">
+   <h3>🏢 Бизнес</h3>
+   <p>Өз бизнесіңді дамыт.</p>
+  </div>
+  <div class="card">
+   <h3>💼 Жұмыстар</h3>
+   <p>Әртүрлі мамандықтарды таңда.</p>
+  </div>
+  <div class="card">
+   <h3>🚔 Полиция</h3>
+   <p>Қоғамдық тәртіпті қорға.</p>
+  </div>
+  <div class="card">
+   <h3>🚑 EMS</h3>
+   <p>Адамдарға көмек көрсет.</p>
+  </div>
+  <div class="card">
+   <h3>🏛 Әкімдік</h3>
+   <p>Қала өміріне үлес қос.</p>
+  </div>
+  <div class="card">
+   <h3>👥 Фракциялар</h3>
+   <p>Ұйымдарға қосылып, мансап құр.</p>
+  </div>
+ </div>
+</section>
+
+<!-- ЖАҢАЛЫҚТАР -->
+<section id="news">
+ <h2 class="title">📰 ЖАҢАЛЫҚТАР</h2>
+ <p class="subtitle">TULPAR ONLINE жаңалықтары</p>
+
+ <div class="news">
+  <div class="card">
+   <small>📢 ЖОБА</small>
+   <h3>TULPAR ONLINE</h3>
+   <p>Жобамыздың жаңалықтары мен хабарландыруларын бақыла!</p>
+  </div>
+  <div class="card">
+   <small>🎁 БОНУСТАР</small>
+   <h3>Жаңа промокодтар</h3>
+   <p>Жаңа промокодтар мен акциялар Telegram арнасында жарияланады.</p>
+  </div>
+ </div>
+</section>
+
+<!-- ЖҮКТЕУ -->
+<section class="dark" id="download">
+ <div class="download">
+  <h2 class="title">TULPAR ONLINE</h2>
+  <p class="subtitle">
+   Ойынға қосыл және өз тарихыңды баста!
+  </p>
+  <a class="btn" href="https://t.me/TulparOnlineOff">
+   ОЙЫНДЫ ЖҮКТЕУ
+  </a>
+  <a class="btn btn2" href="https://t.me/TulparOnlineOff">
+   TELEGRAM
+  </a>
+ </div>
+</section>
+
+<footer>
+ <div class="logo">TULPAR ONLINE</div>
+ <p>© 2026 TULPAR ONLINE</p>
+ <p>Барлық құқықтар қорғалған.</p>
+ <p>
+  <a href="https://t.me/TulparOnlineOff">
+   Біздің Telegram
+  </a>
+ </p>
+</footer>
+
+<script>
+function copyPromo(code,button){
+ if(navigator.clipboard){
+  navigator.clipboard.writeText(code).then(()=>{
+   document.getElementById('copyStatus').innerText=
+   '✓ Промокод көшірілді: '+code;
+  }).catch(()=>{
+   document.getElementById('copyStatus').innerText=
+   'Промокод: '+code;
+  });
+ }else{
+  document.getElementById('copyStatus').innerText=
+  'Промокод: '+code;
+ }
+}
+</script>
+
+</body>
+</html>
